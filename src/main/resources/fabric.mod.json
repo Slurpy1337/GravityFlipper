@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "ondamagegravityflip",
+	"version": "${version}",
+	"name": "On Damage Gravity Flip",
+	"description": "Randomly changes player gravity direction whenever a player takes damage.",
+	"authors": ["Saba"],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/ondamagegravityflip/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.example.OnDamageGravityFlip"],
+		"client": ["com.example.OnDamageGravityFlipClient"]
+	},
+	"mixins": ["ondamagegravityflip.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"gravity_changer": "*"
+	}
+}
